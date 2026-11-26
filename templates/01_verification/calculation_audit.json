@@ -1,0 +1,50 @@
+{
+  "article_id": "T01",
+  "title": "示例：某业务场景下的双方案成本与收益边界对比",
+  "data_nature": "教学示意算例（非真实企业经营数据）",
+  "audit_date": "YYYY-MM-DD",
+  "applicable_scope": "适用于常规标准结算口径，未计入特殊税费减免与极端波动场景",
+  "inputs": {
+    "volume": {
+      "value": 10000,
+      "unit": "单位（如 kWh / 件 / 小时）",
+      "note": "基准规模假设"
+    },
+    "price_plan_a": {
+      "value": 0.45,
+      "unit": "元/单位",
+      "note": "方案 A 单价"
+    },
+    "price_plan_b": {
+      "value": 0.52,
+      "unit": "元/单位",
+      "note": "方案 B 单价"
+    },
+    "extra_cost_b": {
+      "value": 300,
+      "unit": "元",
+      "note": "方案 B 固定附加成本"
+    }
+  },
+  "formulas": [
+    "revenue_a = volume * price_plan_a",
+    "net_revenue_b = volume * price_plan_b - extra_cost_b",
+    "delta_b_minus_a = net_revenue_b - revenue_a"
+  ],
+  "outputs": {
+    "revenue_a": {
+      "value": 4500,
+      "unit": "元"
+    },
+    "net_revenue_b": {
+      "value": 4900,
+      "unit": "元"
+    },
+    "delta_b_minus_a": {
+      "value": 400,
+      "unit": "元"
+    }
+  },
+  "reversal_condition": "当两方案价差小于 0.03 元/单位（即 300 / 10000）时，方案 B 净收益将反转为低于方案 A。",
+  "verification_status": "passed"
+}

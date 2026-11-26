@@ -1,0 +1,26 @@
+# Local secrets & credentials (NEVER commit)
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+*cookie*
+
+# Private raw sources & platform receipts
+raw_sources/
+*receipt*.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / Node temporary files
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.log
