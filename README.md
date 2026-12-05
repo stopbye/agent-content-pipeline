@@ -51,6 +51,7 @@ flowchart LR
 agent-content-pipeline/
 ├── README.md                                  # 项目总览与方法论入口
 ├── AGENTS.template.md                         # 核心：可直接复制到你项目根目录的 Agent 协作规则模板
+├── assets/                                    # 脱敏后的流水线实战产出效果演示
 ├── docs/
 │   ├── 01_methodology_overview.md             # 方法论详解：为什么普通 AI 写作会做废？
 │   ├── 02_four_quality_gates.md               # 四道质量门禁实战标准
@@ -68,6 +69,24 @@ agent-content-pipeline/
     └── 03_review/
         └── quality_gate_checklist.md          # 单篇文章四道门禁验收清单
 ```
+
+---
+
+## 实战产出效果演示（已脱敏）
+
+以下样例均由本方法论流水线在真实垂直行业场景中端到端产出（仅做账号与敏感标识脱敏）：
+
+### 1. 极简建筑科技风配图（封面 + 机制图，零文字、零水印）
+
+![极简建筑科技风配图演示](assets/showcase_01_minimalist_tech_visuals.jpg)
+
+### 2. 独立算例复核 + 300 dpi Python 自动出图
+
+![独立算例复核与300dpi数据图演示](assets/showcase_02_quantitative_audit_chart.png)
+
+### 3. 一屏式本地终审看板与 6 项接口读回验收（脱敏示意）
+
+![本地终审看板与草稿箱读回验收演示](assets/showcase_03_sanitized_review_board.png)
 
 ---
 
